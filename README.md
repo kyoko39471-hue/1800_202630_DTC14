@@ -58,7 +58,7 @@ The phrases are already stored in the team's Firestore project. A new Firebase p
 ## Folder Structure
 
 ```
-├── *.html                 # the six pages: index, login, main, eachCategory, savedphrases, profile
+├── *.html                 # the six pages: index, login, main, eachCategory, savedPhrases, profile
 ├── src/
 │   ├── firebaseConfig.js  # Firebase setup
 │   ├── authentication.js  # sign up, log in, log out

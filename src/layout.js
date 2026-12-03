@@ -34,7 +34,7 @@ export function mountLayout(active) {
     if (nav)
         nav.innerHTML = [
             ['home', 'Home', 'main.html'],
-            ['bookmark', 'Saved', 'savedphrases.html'],
+            ['bookmark', 'Saved', 'savedPhrases.html'],
             ['user', 'Profile', 'profile.html'],
         ]
             .map(
@@ -51,7 +51,7 @@ export function mountLayout(active) {
         const appPages = [
             'main.html',
             'eachCategory.html',
-            'savedphrases.html',
+            'savedPhrases.html',
             'profile.html',
         ];
         const fromApp = appPages.some(

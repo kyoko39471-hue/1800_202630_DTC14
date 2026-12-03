@@ -6,7 +6,7 @@ const pages = [
     'login',
     'main',
     'eachCategory',
-    'savedphrases',
+    'savedPhrases',
     'profile',
 ];
 
